@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tax Center | Ivy Tax & Accounting, Manhattan CPAs</title>
+  <meta name="description" content="Upcoming IRS due dates with a live countdown, refund trackers, tax forms, tax rates and a record retention guide from Ivy Tax and Accounting Services.">
+  <meta name="theme-color" content="#0F3B2C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M0 20C0 6 6 0 20 0h20v20c0 14-6 20-20 20H0z' fill='%230F3B2C'/%3E%3Cpath d='M11 30c0-11 6-18 19-19 0 12-7 19-19 19z' fill='%23D8F57E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+</head>
+<body data-page="tax-center">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero__bg" aria-hidden="true"><div class="ledger ledger-mask"></div></div>
+      <div class="container">
+        <nav class="crumbs fade-up" style="--d:0s" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Tax Center</span></nav>
+        <h1>
+          <span class="line"><span style="--i:0">Tools, dates &amp;</span></span>
+          <span class="line"><span style="--i:1"><em class="hl">straight answers.</em></span></span>
+        </h1>
+        <p class="lead fade-up" style="--d:.5s">Everything you need between conversations with your CPA: what's due and when, where your refund is, which forms you need and how long to keep your records.</p>
+      </div>
+      <svg class="page-hero__art" viewBox="0 0 400 400" aria-hidden="true">
+        <rect x="80" y="90" width="240" height="230" rx="28" fill="#0F3B2C"/>
+        <rect x="80" y="90" width="240" height="64" rx="28" fill="#174636"/>
+        <rect x="80" y="126" width="240" height="28" fill="#174636"/>
+        <rect x="128" y="70" width="12" height="44" rx="6" fill="#B9E46C"/><rect x="260" y="70" width="12" height="44" rx="6" fill="#B9E46C"/>
+        <g fill="rgba(232,239,228,.14)">
+          <rect x="110" y="178" width="34" height="28" rx="7"/><rect x="155" y="178" width="34" height="28" rx="7"/><rect x="200" y="178" width="34" height="28" rx="7"/><rect x="245" y="178" width="34" height="28" rx="7"/>
+          <rect x="110" y="218" width="34" height="28" rx="7"/><rect x="155" y="218" width="34" height="28" rx="7"/><rect x="245" y="218" width="34" height="28" rx="7"/>
+          <rect x="110" y="258" width="34" height="28" rx="7"/><rect x="155" y="258" width="34" height="28" rx="7"/><rect x="200" y="258" width="34" height="28" rx="7"/><rect x="245" y="258" width="34" height="28" rx="7"/>
+        </g>
+        <rect x="200" y="218" width="34" height="28" rx="7" fill="#B9E46C"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></rect>
+        <circle cx="300" cy="300" r="46" fill="#F7F4EC" stroke="#0F3B2C" stroke-width="5"/>
+        <path d="M300 272v28" stroke="#0F3B2C" stroke-width="5" stroke-linecap="round" style="transform-origin:300px 300px;animation:spin 6s linear infinite"/>
+        <path d="M300 300h18" stroke="#2B6A52" stroke-width="5" stroke-linecap="round" style="transform-origin:300px 300px;animation:spin 72s linear infinite"/>
+        <circle cx="300" cy="300" r="5" fill="#0F3B2C"/>
+      </svg>
+    </section>
+
+    <!-- Deadlines -->
+    <section class="section" id="deadlines" style="padding-top:20px">
+      <div class="container">
+        <div class="dial-wrap" style="background:var(--mint);border-radius:var(--leafr);padding:clamp(28px,4vw,56px);margin-bottom:clamp(50px,7vw,90px)">
+          <div class="dial" data-reveal="scale" role="timer" aria-label="Days remaining until the next IRS deadline">
+            <svg viewBox="0 0 300 300" aria-hidden="true">
+              <defs><linearGradient id="dialGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8F57E"/><stop offset="1" stop-color="#2E8B57"/></linearGradient></defs>
+              <circle class="tk" cx="150" cy="150" r="146"/>
+              <circle class="tr" cx="150" cy="150" r="122"/>
+              <circle class="pr" cx="150" cy="150" r="122"/>
+              <circle class="sec" cx="150" cy="150" r="96"/>
+            </svg>
+            <div class="dial__center"><span class="dial__days">0</span><span class="dial__lbl">days to go</span><span class="dial__hms">00h 00m 00s</span></div>
+          </div>
+          <div class="dial-info">
+            <span class="eyebrow" data-reveal>Next IRS deadline</span>
+            <p class="dial-info__name" data-reveal style="--i:1;margin-top:18px;font-size:clamp(2rem,3.6vw,3rem)" data-deadline-name>Loading…</p>
+            <p class="dial-info__date" data-reveal style="--i:2" data-deadline-date></p>
+            <div class="tags" data-deadline-tags="5" data-reveal style="--i:3"></div>
+            <p class="muted" data-reveal style="--i:4;font-size:15px;margin:6px 0 18px">Estimated payments, extensions, payroll filings: let us keep the calendar for you.</p>
+            <a class="btn" href="contact.html" data-reveal style="--i:4">Become a client <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-bottom:30px">
+          <div>
+            <span class="eyebrow" data-reveal>Tax due dates</span>
+            <h2 data-reveal style="--i:1">The federal <em class="hl">tax calendar.</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--i:2">Key IRS dates for individuals and businesses. When a date falls on a weekend or holiday, it moves to the next business day, and we've adjusted for that below.</p>
+        </div>
+        <div class="timeline" data-timeline></div>
+        <p class="muted" style="font-size:13px;margin-top:18px">General guidance only. Fiscal-year filers, disaster-area extensions and state deadlines can differ. Ask us about your situation.</p>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section class="section sand" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Quick tools</span>
+            <h2 data-reveal style="--i:1">Look it up <em class="hl">in seconds.</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--i:2">Official sources, one click away. These links open the IRS and New York State websites in a new tab.</p>
+        </div>
+        <div class="tools">
+          <a class="tool" href="https://www.irs.gov/refunds" target="_blank" rel="noopener" data-reveal style="--i:0">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span>
+            <h3>Track your federal refund</h3><p>Check the status of your IRS refund with “Where's My Refund?”</p><span class="ext">irs.gov</span>
+          </a>
+          <a class="tool" href="https://www.tax.ny.gov/pit/file/refund.htm" target="_blank" rel="noopener" data-reveal style="--i:1">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg></span>
+            <h3>Track your NY refund</h3><p>New York State income tax refund status from the Department of Taxation and Finance.</p><span class="ext">tax.ny.gov</span>
+          </a>
+          <a class="tool" href="https://www.irs.gov/forms-instructions" target="_blank" rel="noopener" data-reveal style="--i:2">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+            <h3>IRS forms &amp; publications</h3><p>Download federal forms, instructions and publications.</p><span class="ext">irs.gov</span>
+          </a>
+          <a class="tool" href="https://www.tax.ny.gov/forms/" target="_blank" rel="noopener" data-reveal style="--i:0">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span>
+            <h3>State tax forms</h3><p>New York State personal and business tax forms.</p><span class="ext">tax.ny.gov</span>
+          </a>
+          <a class="tool" href="https://www.irs.gov/filing/federal-income-tax-rates-and-brackets" target="_blank" rel="noopener" data-reveal style="--i:1">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16v-4M12 16V8M17 16V5"/></svg></span>
+            <h3>Tax rates &amp; brackets</h3><p>Current federal income tax rates and brackets.</p><span class="ext">irs.gov</span>
+          </a>
+          <a class="tool" href="https://healthytaxes.clientportal.com/#/login" target="_blank" rel="noopener" data-reveal style="--i:2">
+            <span class="tool__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+            <h3>Secure client portal</h3><p>Upload documents and download your returns securely. Existing clients only.</p><span class="ext">Ivy Tax client portal</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Record retention -->
+    <section class="section dark" id="retention">
+      <div class="container retention">
+        <div>
+          <span class="eyebrow" data-reveal>Record retention guide</span>
+          <h2 data-reveal style="--i:1;margin-top:18px">How long should I <em class="hl">keep this?</em></h2>
+          <p class="lead" data-reveal style="--i:2;margin-top:20px">Pick a type of record to see how long the IRS generally expects you to hold on to it.</p>
+          <div class="ret-picker" data-reveal style="--i:3">
+            <button data-k="returns" aria-pressed="true">Tax returns</button>
+            <button data-k="payroll" aria-pressed="false">Payroll records</button>
+            <button data-k="underreport" aria-pressed="false">Under-reported income</button>
+            <button data-k="baddebt" aria-pressed="false">Bad debt / worthless securities</button>
+            <button data-k="property" aria-pressed="false">Property &amp; basis</button>
+            <button data-k="nofile" aria-pressed="false">Unfiled years</button>
+          </div>
+        </div>
+        <div class="ret-result" data-retention data-reveal="scale" style="--i:1" aria-live="polite">
+          <div class="ret-years">3<small>years</small></div>
+          <div class="ret-bar" aria-hidden="true"></div>
+          <div class="ret-what"></div>
+          <p class="ret-why"></p>
+          <p class="ret-fine">Periods are generally measured from the date you filed the return. When in doubt, keep it, or ask us.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js?v=5"></script>
+</body>
+</html>
